@@ -1,0 +1,15 @@
+# Virtual environment
+.ra/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Private resume files
+data/sample_resumes/*.pdf
+
+# Pytest cache
+.pytest_cache/
