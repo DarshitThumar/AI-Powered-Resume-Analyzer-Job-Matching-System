@@ -1,0 +1,29 @@
+Junior Machine Learning Engineer
+
+We are looking for a fresher with knowledge of
+Python, Machine Learning and Data Analysis.
+
+Required Skills:
+
+Python
+SQL
+Pandas
+NumPy
+Scikit-learn
+Machine Learning
+Deep Learning
+Git
+Docker
+AWS
+
+Education:
+
+Bachelor's Degree in Computer Science,
+Computer Engineering or related field.
+
+Responsibilities:
+
+Develop machine learning models.
+Perform data preprocessing.
+Evaluate model performance.
+Deploy machine learning applications.

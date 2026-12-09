@@ -1,0 +1,9 @@
+PyMuPDF
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+sentence-transformers
+streamlit
+pytest

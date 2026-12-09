@@ -1,0 +1,74 @@
+{
+    "programming_languages": [
+        "Python", "Java", "C", "C++", "C#",
+        "JavaScript", "TypeScript", "R", "Go"
+    ],
+    "databases": [
+        "SQL", "MySQL", "PostgreSQL",
+        "MongoDB", "SQLite", "Redis",
+        "Oracle", "SQL Server"
+    ],
+    "data_analytics": [
+        "Pandas", "NumPy", "Matplotlib",
+        "Seaborn", "Power BI", "Tableau",
+        "Excel", "Data Visualization",
+        "Data Analysis", "Statistics"
+    ],
+    "machine_learning": [
+        "Machine Learning", "Scikit-learn",
+        "Linear Regression", "Logistic Regression",
+        "Decision Tree", "Random Forest",
+        "XGBoost", "SVM", "KNN",
+        "Clustering", "PCA",
+        "Feature Engineering",
+        "Model Evaluation"
+    ],
+    "deep_learning": [
+        "Deep Learning", "TensorFlow",
+        "PyTorch", "Keras", "CNN",
+        "RNN", "LSTM", "GRU",
+        "Transformers", "Neural Networks",
+        "Transfer Learning"
+    ],
+    "nlp": [
+        "NLP", "NLTK", "spaCy",
+        "TF-IDF", "Cosine Similarity",
+        "Sentence Transformers", "BERT",
+        "Sentiment Analysis",
+        "Named Entity Recognition",
+        "Text Classification",
+        "Word2Vec", "Hugging Face"
+    ],
+    "computer_vision": [
+        "Computer Vision", "OpenCV",
+        "YOLO", "Object Detection",
+        "Image Classification", "OCR"
+    ],
+    "generative_ai": [
+        "Generative AI", "LLM",
+        "RAG", "LangChain", "LangGraph",
+        "Prompt Engineering", "Agentic AI",
+        "FAISS", "ChromaDB"
+    ],
+    "cloud_devops": [
+        "AWS", "Azure", "GCP",
+        "Docker", "Kubernetes",
+        "Linux", "Git", "GitHub",
+        "CI/CD", "Jenkins", "MLflow"
+    ],
+    "web_development": [
+        "HTML", "CSS", "React",
+        "Angular", "Node.js", "Flask",
+        "Django", "FastAPI", "Streamlit",
+        "REST API", "Spring Boot"
+    ],
+    "big_data": [
+        "Apache Spark", "Hadoop",
+        "Kafka", "PySpark", "Airflow"
+    ],
+    "software_engineering": [
+        "OOP", "Data Structures",
+        "Algorithms", "Unit Testing",
+        "Pytest", "Agile"
+    ]
+}
